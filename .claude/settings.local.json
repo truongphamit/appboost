@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:api.github.com)",
+      "WebFetch(domain:itunes.apple.com)",
+      "Bash(xcodebuild -scheme aso -destination 'platform=macOS' build 2>&1 | tail -30)",
+      "Bash(xcodebuild -scheme aso -destination 'platform=macOS' build 2>&1 | grep -E \"error:|warning:\" | head -30)",
+      "Bash(xcodebuild -scheme aso -destination 'platform=macOS' build 2>&1 | grep -E \"error:|BUILD\" | head -10)",
+      "Bash(xcodebuild -scheme aso -destination 'platform=macOS' build 2>&1 | grep -E \"error:\" | head -20)",
+      "Bash(xcodebuild -scheme aso -destination 'platform=macOS' build 2>&1 | grep -E \"\\(error:|BUILD\\)\" | head -40)",
+      "Bash(wc -l /Users/truongpham/vibe-projects/aso/aso/Models/*.swift)",
+      "Bash(wc -l /Users/truongpham/vibe-projects/aso/aso/Services/*.swift)",
+      "Bash(find /Users/truongpham/vibe-projects/aso/aso -name \"*Color*\" -o -name \"*Theme*\" -o -name \"*Style*\" | grep -E \"\\\\.\\(swift|json\\)$\")",
+      "Bash(find /Users/truongpham/vibe-projects/aso/aso -type f -name \"*.swift\" -exec grep -l \"Color\\\\|colorFromString\\\\|@Environment.*\\\\.colorScheme\" {} \\\\; | head -15)"
+    ]
+  }
+}
